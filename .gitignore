@@ -1,13 +1,9 @@
+# Build outputs (bin/PopLDdecay2 is tracked on purpose: release archives ship it)
+build/
 *.o
-/bin/*.o
-/bin/PopLDdecay
-/bin/PopLDdecay.exe
-src/tmpsrc/
-stamp-h1
-config.log
-config.status
-config.h.in~
-autom4te.cache/
-.deps/
-Test/
+*.a
+*.so
+
+# Editor / OS noise
+*.swp
 .DS_Store
