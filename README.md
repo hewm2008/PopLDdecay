@@ -2,7 +2,7 @@
 
 **Fast, memory-efficient linkage disequilibrium (LD) decay analysis**
 </br></br>
-The <i><b>[PopLDdecay2 article](https://doi.org/10.1002/imt2.70211)</b></i> will be published in <b> [iMeta](https://doi.org/10.1002/imt2.70211)</b>, please cited this new article if possible
+![NEW](https://img.shields.io/badge/★-NEW-brightgreen?style=flat-square) The <i><b>[PopLDdecay2 article](https://doi.org/10.1002/imt2.70211)</b></i> will be published in <b> [iMeta](https://doi.org/10.1002/imt2.70211)</b>, please cited this new article if possible
 </br>DOI:[10.1002/imt2.70211](https://doi.org/10.1002/imt2.70211) 
 </br></br>
 
@@ -294,7 +294,7 @@ They cover 119 cases: 95 output digests, 21 behavioral assertions, and 3 documen
 - join the<b><i> QQ group : 125293663</b></i>
 
 ## Citation
-please cited this [new article](https://doi.org/10.1002/imt2.70211) if possible
+![NEW](https://img.shields.io/badge/★-NEW-brightgreen?style=flat-square) please cited this [new article](https://doi.org/10.1002/imt2.70211) if possible
 </br>Jiayi Da, Weiming He, Jian Yang, Qigang Li, Bin Yu, Baosheng Feng, Lian Xu,PopLDdecay2: a scalable high-performance framework for linkage disequilibrium decay analysis in large-scale population genomics, iMeta, 2026;, imt2.70211, [https://doi.org/10.1002/imt2.7021](https://doi.org/10.1002/imt2.70211)
 
 ######################swimming in the sky and flying in the sea #############################
